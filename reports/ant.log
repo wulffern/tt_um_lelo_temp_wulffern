@@ -2,6 +2,7 @@
 Magic 8.3 revision 541 - Compiled on Fri Aug 15 10:24:53 CEST 2025.
 Starting magic under Tcl interpreter
 Using the terminal as the console.
+WARNING: RLIMIT_NOFILE is above 1024 and Tcl_Version<9 this may cause runtime issues [rlim_cur=2560]
 Using NULL graphics device.
 (Magic) SigWatchFile2: Invalid argument
 Processing system .magicrc file
@@ -71,11 +72,8 @@ Scaled magic input cell JNWTR_CAPX1 geometry by factor of 2
 Cell LELO_TEMP_BIAS read from path ../design/LELO_TEMP_SKY130A
 Cell LELOTEMP_BIAS_IBP read from path ../design/LELO_TEMP_SKY130A/../LELO_TEMP_SKY130A
 Cell LELOTEMP_BIAS_IBP_R_LAD read from path ../design/LELO_TEMP_SKY130A/../LELO_TEMP_SKY130A
-File <../design/LELO_TEMP_SKY130A/../LELO_TEMP_SKY130A/../REY_ATR_SKY130A/REYATR_RES_36CTAPTOP.mag> is already locked by pid 4965.  Opening read-only.
 Cell REYATR_RES_36CTAPTOP read from path ../design/LELO_TEMP_SKY130A/../LELO_TEMP_SKY130A/../REY_ATR_SKY130A
-File <../design/LELO_TEMP_SKY130A/../LELO_TEMP_SKY130A/../REY_ATR_SKY130A/REYATR_RES_36CTAPBOT.mag> is already locked by pid 4965.  Opening read-only.
 Cell REYATR_RES_36CTAPBOT read from path ../design/LELO_TEMP_SKY130A/../LELO_TEMP_SKY130A/../REY_ATR_SKY130A
-File <../design/LELO_TEMP_SKY130A/../LELO_TEMP_SKY130A/../REY_ATR_SKY130A/REYATR_RES_36C2F0.mag> is already locked by pid 4965.  Opening read-only.
 Cell REYATR_RES_36C2F0 read from path ../design/LELO_TEMP_SKY130A/../LELO_TEMP_SKY130A/../REY_ATR_SKY130A
 Cell LELOTEMP_BIAS_IBP_P_SU read from path ../design/LELO_TEMP_SKY130A/../LELO_TEMP_SKY130A
 Cell LELOTEMP_BIAS_IBP_P_SRC read from path ../design/LELO_TEMP_SKY130A/../LELO_TEMP_SKY130A
@@ -92,16 +90,12 @@ Cell LELOTEMP_OTAR_R_DEG read from path ../design/LELO_TEMP_SKY130A/../LELO_TEMP
 Cell LELOTEMP_OTAR_P_SW read from path ../design/LELO_TEMP_SKY130A/../LELO_TEMP_SKY130A/../LELO_TEMP_SKY130A
 Cell REYATR_PCH_4C1F2D read from path ../design/LELO_TEMP_SKY130A/../LELO_TEMP_SKY130A/../LELO_TEMP_SKY130A/../REY_ATR_SKY130A
 Cell LELOTEMP_OTAR_P_IN_B read from path ../design/LELO_TEMP_SKY130A/../LELO_TEMP_SKY130A/../LELO_TEMP_SKY130A
-File <../design/LELO_TEMP_SKY130A/../LELO_TEMP_SKY130A/../LELO_TEMP_SKY130A/../REY_ATR_SKY130A/REYATR_PCH_11CTAPTOP.mag> is already locked by pid 4965.  Opening read-only.
 Cell REYATR_PCH_11CTAPTOP read from path ../design/LELO_TEMP_SKY130A/../LELO_TEMP_SKY130A/../LELO_TEMP_SKY130A/../REY_ATR_SKY130A
-File <../design/LELO_TEMP_SKY130A/../LELO_TEMP_SKY130A/../LELO_TEMP_SKY130A/../REY_ATR_SKY130A/REYATR_PCH_11CTAPBOT.mag> is already locked by pid 4965.  Opening read-only.
 Cell REYATR_PCH_11CTAPBOT read from path ../design/LELO_TEMP_SKY130A/../LELO_TEMP_SKY130A/../LELO_TEMP_SKY130A/../REY_ATR_SKY130A
 Cell REYATR_LVT_PCH_11C5F0 read from path ../design/LELO_TEMP_SKY130A/../LELO_TEMP_SKY130A/../LELO_TEMP_SKY130A/../REY_ATR_SKY130A
 Cell LELOTEMP_OTAR_P_IN_A read from path ../design/LELO_TEMP_SKY130A/../LELO_TEMP_SKY130A/../LELO_TEMP_SKY130A
 Cell LELOTEMP_OTAR_P_BIAS read from path ../design/LELO_TEMP_SKY130A/../LELO_TEMP_SKY130A/../LELO_TEMP_SKY130A
-File <../design/LELO_TEMP_SKY130A/../LELO_TEMP_SKY130A/../LELO_TEMP_SKY130A/../REY_ATR_SKY130A/REYATR_PCH_11C5F0.mag> is already locked by pid 4965.  Opening read-only.
 Cell REYATR_PCH_11C5F0 read from path ../design/LELO_TEMP_SKY130A/../LELO_TEMP_SKY130A/../LELO_TEMP_SKY130A/../REY_ATR_SKY130A
-File <../design/LELO_TEMP_SKY130A/../LELO_TEMP_SKY130A/../LELO_TEMP_SKY130A/../REY_ATR_SKY130A/REYATR_PCH_11C5F0D.mag> is already locked by pid 4965.  Opening read-only.
 Cell REYATR_PCH_11C5F0D read from path ../design/LELO_TEMP_SKY130A/../LELO_TEMP_SKY130A/../LELO_TEMP_SKY130A/../REY_ATR_SKY130A
 Cell LELOTEMP_OTAR_N_MIRR read from path ../design/LELO_TEMP_SKY130A/../LELO_TEMP_SKY130A/../LELO_TEMP_SKY130A
 Cell REYATR_NCH_4CTAPTOP read from path ../design/LELO_TEMP_SKY130A/../LELO_TEMP_SKY130A/../LELO_TEMP_SKY130A/../REY_ATR_SKY130A
@@ -112,7 +106,6 @@ Cell LELOTEMP_OTAR_N_LOAD_B read from path ../design/LELO_TEMP_SKY130A/../LELO_T
 Cell LELOTEMP_OTAR_N_LOAD_A read from path ../design/LELO_TEMP_SKY130A/../LELO_TEMP_SKY130A/../LELO_TEMP_SKY130A
 Cell LELOTEMP_BIAS_IBP_N_G read from path ../design/LELO_TEMP_SKY130A/../LELO_TEMP_SKY130A
 Cell LELOTEMP_BIAS_IBP_CAP_VCP read from path ../design/LELO_TEMP_SKY130A/../LELO_TEMP_SKY130A
-File <../design/LELO_TEMP_SKY130A/../LELO_TEMP_SKY130A/../REY_ATR_SKY130A/REYATR_CAPX1.mag> is already locked by pid 4965.  Opening read-only.
 Cell REYATR_CAPX1 read from path ../design/LELO_TEMP_SKY130A/../LELO_TEMP_SKY130A/../REY_ATR_SKY130A
 Cell LELOTEMP_BIAS_IBP_CAP_LPI_B read from path ../design/LELO_TEMP_SKY130A/../LELO_TEMP_SKY130A
 Cell LELOTEMP_BIAS_IBP_CAP_LPI_A read from path ../design/LELO_TEMP_SKY130A/../LELO_TEMP_SKY130A

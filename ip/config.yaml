@@ -5,7 +5,7 @@
 #- Temperature sensor (sky130A)
 lelo_temp_sky130a:
   remote: git@github.com:wulffern/lelo_temp_sky130a
-  revision: 1cc7fa7833d8c1e87cb934978d3a2267f0de5456
+  revision: e439fe6b9351ea47a288847131337f483b2dbfcd
 
 #- Carsten's PDK. Borders, symbols, loop stability
 cpdk:
@@ -15,7 +15,7 @@ cpdk:
 #- Technology library
 tech_sky130A:
   remote: git@github.com:wulffern/tech_sky130A.git
-  revision: 29ff5307c3b5b4be029858d8e8abe1fb03fad9a4
+  revision: 1acb8778b57c8c9d5335de142754de5946c3c6aa
 
 #- Analog transistor library
 jnw_atr_sky130a:
@@ -30,17 +30,17 @@ jnw_bias_sky130a:
 #- Standard cells
 jnw_tr_sky130a:
   remote: git@github.com:analogicus/jnw_tr_sky130A.git
-  revision: 4e76dc75ea9ad1617c20e1f4229c333765911082
+  revision: f1b7809ae86886694ff243b163c28d8783458a53
 
 #- Transistor library
 lelo_atr_sky130a:
   remote: git@github.com:wulffern/lelo_atr_sky130a.git
-  revision: b05bc5450fc0869acdc2b35ad30c8c612fa467b7
+  revision: 324ff03909c121a669d3f5761db6b3b11b003c52
 
 #- layer, metal left free for the router. Same device sizes as jnw_atr.
 rey_atr_sky130a:
   remote: git@github.com:wulffern/rey_atr_sky130a.git
-  revision: 21a0a57ef97d5c0667aac69ede5f4f6d7596e0cc
+  revision: 3742bcc0521d36627485a0c5db2ebef7b428ed2c
 
 #- resistor from here
 rey_tr_sky130a:
